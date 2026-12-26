@@ -1,0 +1,25 @@
+# Node.js
+node_modules/
+npm-debug.log*
+.env
+
+# Android / Gradle
+.gradle/
+build/
+**/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+.cxx/
+captures/
+
+# IDE
+.idea/
+*.iml
+
+# Archives / Divers
+*.zip
+.DS_Store
+Thumbs.db

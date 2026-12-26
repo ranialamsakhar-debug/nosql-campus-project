@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/logo_campus_acces"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@drawable/logo_campus_acces"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CampusAcces">
+
+        <activity
+            android:name=".ui.auth.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.CampusAcces.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.home.HomeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar" />
+
+        <activity
+            android:name=".ui.alerts.AlertsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar" />
+
+        <activity
+            android:name=".ui.alerts.AlertDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar" />
+
+        <activity
+            android:name=".ui.history.ProfileBadgesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar" />
+
+        <activity
+            android:name=".ui.history.MyBuildingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar" />
+
+        <activity
+            android:name=".ui.history.HistoryActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar" />
+
+        <activity
+            android:name=".ui.history.AccessRequestsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.simulator.SimulatorActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.simulator.EvacuationActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar" />
+
+        <activity
+            android:name=".ui.admin.AdminUsersActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar" />
+
+        <activity
+            android:name=".ui.admin.AdminBadgesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar" />
+
+        <activity
+            android:name=".ui.admin.AdminBuildingsRulesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar" />
+
+        <activity
+            android:name=".ui.admin.AdminThresholdsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.admin.AuditLogsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar" />
+
+        <activity
+            android:name=".ui.home.DashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar" />
+
+        <activity
+            android:name=".ui.admin.ReportsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CampusAcces.NoActionBar" />
+
+    </application>
+
+</manifest>

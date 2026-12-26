@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CampusAcces</string>
+    <string name="campus_subtitle">Contrôle d\'accès intelligent du campus</string>
+
+    <!-- Splash -->
+    <string name="splash_checking">Vérification de la session…</string>
+
+    <!-- Connexion -->
+    <string name="login_title">Connexion</string>
+    <string name="login_subtitle">Connectez-vous avec votre compte universitaire</string>
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="login_loading">Connexion en cours…</string>
+    <string name="error_email_required">Veuillez saisir votre adresse e-mail.</string>
+    <string name="error_email_invalid">Format d\'adresse e-mail invalide.</string>
+    <string name="error_password_required">Veuillez saisir votre mot de passe.</string>
+    <string name="error_network">Impossible de joindre le serveur. Vérifiez que le backend est démarré.</string>
+    <string name="error_session_expired">Session expirée, veuillez vous reconnecter.</string>
+    <string name="error_unknown">Une erreur inattendue est survenue.</string>
+
+    <!-- Accueil -->
+    <string name="home_welcome">Bonjour, %1$s</string>
+    <string name="home_section_modules">Modules disponibles</string>
+    <string name="home_empty_modules">Aucun module disponible pour ce rôle.</string>
+    <string name="menu_logout">Déconnexion</string>
+    <string name="logout_confirm_title">Déconnexion</string>
+    <string name="logout_confirm_message">Voulez-vous vraiment vous déconnecter de CampusAcces ?</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_confirm">Confirmer</string>
+    <string name="module_coming_soon">Le module « %1$s » sera activé à l\'étape suivante.</string>
+
+    <!-- Libellés de rôles -->
+    <string name="role_etudiant">Étudiant</string>
+    <string name="role_enseignant">Enseignant</string>
+    <string name="role_personnel">Personnel</string>
+    <string name="role_visiteur">Visiteur</string>
+    <string name="role_security_agent">Agent de sécurité</string>
+    <string name="role_admin">Administrateur</string>
+    <string name="role_responsable_departement">Responsable de département</string>
+    <string name="role_auditeur">Auditeur</string>
+
+    <!-- Modules par rôle -->
+    <string name="mod_profile_badges_title">Profil et badges</string>
+    <string name="mod_profile_badges_desc">Consulter mon profil, mes badges et déclarer une perte</string>
+    <string name="mod_temp_badge_title">Mon badge temporaire</string>
+    <string name="mod_temp_badge_desc">Consulter mon badge visiteur et sa validité</string>
+    <string name="mod_my_buildings_title">Bâtiments autorisés</string>
+    <string name="mod_my_buildings_desc">Voir mes accès et horaires par bâtiment</string>
+    <string name="mod_history_title">Mon historique</string>
+    <string name="mod_history_desc">Consulter mes passages autorisés et refusés</string>
+    <string name="mod_access_request_title">Demande d\'accès exceptionnel</string>
+    <string name="mod_access_request_desc">Demander un accès ponctuel à un bâtiment ou horaire</string>
+
+    <string name="mod_dashboard_title">Tableau de bord</string>
+    <string name="mod_dashboard_desc">Indicateurs d\'activité et alertes critiques</string>
+    <string name="mod_alerts_title">Alertes de sécurité</string>
+    <string name="mod_alerts_desc">Filtrer, consulter et traiter ou ignorer les alertes</string>
+    <string name="mod_search_logs_title">Recherche de passages</string>
+    <string name="mod_search_logs_desc">Consulter l\'historique par utilisateur, badge ou bâtiment</string>
+    <string name="mod_evacuation_title">Liste d\'évacuation</string>
+    <string name="mod_evacuation_desc">Personnes actuellement présentes dans un bâtiment</string>
+    <string name="mod_simulator_title">Simulateur de lecteur</string>
+    <string name="mod_simulator_desc">Tester un passage de badge et observer les anomalies</string>
+
+    <string name="mod_admin_users_title">Gestion des utilisateurs</string>
+    <string name="mod_admin_users_desc">Créer, modifier ou désactiver des comptes</string>
+    <string name="mod_admin_badges_title">Gestion des badges</string>
+    <string name="mod_admin_badges_desc">Émettre, remplacer ou révoquer des badges</string>
+    <string name="mod_admin_buildings_title">Bâtiments et règles</string>
+    <string name="mod_admin_buildings_desc">Configurer bâtiments, zones, horaires et règles</string>
+    <string name="mod_admin_thresholds_title">Seuils de détection IA</string>
+    <string name="mod_admin_thresholds_desc">Ajuster les seuils d\'anomalies et de z-score</string>
+    <string name="mod_admin_reports_title">Rapports mensuels</string>
+    <string name="mod_admin_reports_desc">Statistiques de fréquentation et refus</string>
+    <string name="mod_audit_title">Journal d\'audit</string>
+    <string name="mod_audit_desc">Consulter la traçabilité des actions sensibles</string>
+
+    <!-- Alertes -->
+    <string name="alerts_title">Alertes de sécurité</string>
+    <string name="alerts_filter_status">Statut</string>
+    <string name="alerts_filter_severity">Sévérité</string>
+    <string name="filter_all">Toutes</string>
+    <string name="status_nouvelle">Nouvelle</string>
+    <string name="status_traitee">Traitée</string>
+    <string name="status_ignoree">Ignorée</string>
+    <string name="severity_critique">Critique</string>
+    <string name="severity_elevee">Élevée</string>
+    <string name="severity_moyenne">Moyenne</string>
+    <string name="severity_faible">Faible</string>
+
+    <string name="alert_type_double_presence">Double présence</string>
+    <string name="alert_type_hors_horaire">Accès hors horaire</string>
+    <string name="alert_type_tentatives_repetees">Tentatives répétées</string>
+    <string name="alert_type_parcours_inhabituel">Parcours inhabituel</string>
+    <string name="alert_type_pic_frequentation">Pic de fréquentation</string>
+
+    <string name="alerts_empty">Aucune alerte ne correspond aux filtres sélectionnés.</string>
+    <string name="btn_retry">Réessayer</string>
+    <string name="alert_detail_title">Détail de l\'alerte</string>
+    <string name="alert_label_id">Référence</string>
+    <string name="alert_label_user">Utilisateur</string>
+    <string name="alert_label_badge">Badge</string>
+    <string name="alert_label_building">Bâtiment</string>
+    <string name="alert_label_date">Date / Heure</string>
+    <string name="alert_label_events">Événements associés</string>
+    <string name="alert_label_handled_by">Traitée par</string>
+    <string name="alert_label_handled_at">Traitée le</string>
+    <string name="btn_mark_treated">Marquer comme traitée</string>
+    <string name="btn_ignore_alert">Ignorer l\'alerte</string>
+    <string name="alert_confirm_treat_title">Traiter l\'alerte</string>
+    <string name="alert_confirm_treat_msg">Confirmer que cette alerte a été analysée et traitée ?</string>
+    <string name="alert_confirm_ignore_title">Ignorer l\'alerte</string>
+    <string name="alert_confirm_ignore_msg">Confirmer le classement de cette alerte comme ignorée ?</string>
+    <string name="alert_updated_success">Statut de l\'alerte mis à jour.</string>
+
+    <!-- Étape 3 : Profil & Badges -->
+    <string name="profile_title">Profil et badges</string>
+    <string name="profile_section_badges">Mes badges</string>
+    <string name="profile_no_badges">Aucun badge associé à ce compte.</string>
+    <string name="badge_report_lost">Déclarer perdu</string>
+    <string name="badge_lost_confirm_title">Déclarer le badge perdu</string>
+    <string name="badge_lost_confirm_msg">Voulez-vous vraiment déclarer le badge %1$s comme perdu ? Il sera immédiatement bloqué.</string>
+    <string name="badge_lost_success">Le badge a été déclaré perdu.</string>
+    <string name="badge_type_principal">Principal</string>
+    <string name="badge_type_secours">Secours</string>
+    <string name="badge_type_temporaire">Temporaire</string>
+    <string name="badge_statut_actif">Actif</string>
+    <string name="badge_statut_perdu">Perdu</string>
+    <string name="badge_statut_revoque">Révoqué</string>
+
+    <!-- Étape 3 : Bâtiments autorisés -->
+    <string name="my_buildings_title">Bâtiments autorisés</string>
+    <string name="my_buildings_empty">Aucun bâtiment autorisé pour ce profil.</string>
+
+    <!-- Étape 3 : Historique & Recherche de passages -->
+    <string name="history_title">Mon historique</string>
+    <string name="search_logs_title">Recherche de passages</string>
+    <string name="history_empty">Aucun passage trouvé pour cette période.</string>
+    <string name="search_logs_empty">Aucun passage trouvé pour ces critères.</string>
+    <string name="search_mode_building">Par bâtiment</string>
+    <string name="search_mode_badge">Par badge</string>
+    <string name="search_mode_user">Par utilisateur</string>
+    <string name="hint_search_value">Identifiant (ex : BAT01, BDG-001, u001)</string>
+    <string name="hint_search_day">Jour (AAAA-MM-JJ)</string>
+    <string name="hint_search_month">Mois (AAAA-MM)</string>
+    <string name="btn_search">Rechercher</string>
+    <string name="error_search_value_required">Veuillez saisir un identifiant.</string>
+    <string name="result_autorise">Autorisé</string>
+    <string name="result_refuse">Refusé</string>
+    <string name="direction_entree">Entrée</string>
+    <string name="direction_sortie">Sortie</string>
+
+    <!-- Étape 3 : Demandes d'accès exceptionnel -->
+    <string name="access_requests_title">Demandes d\'accès exceptionnel</string>
+    <string name="access_request_new">Nouvelle demande</string>
+    <string name="access_request_list">Mes demandes</string>
+    <string name="access_request_empty">Aucune demande enregistrée.</string>
+    <string name="hint_building">Bâtiment</string>
+    <string name="hint_date_debut">Début (ex : 2026-12-14 08:00)</string>
+    <string name="hint_date_fin">Fin (ex : 2026-12-14 20:00)</string>
+    <string name="hint_motif">Motif de la demande</string>
+    <string name="btn_submit_request">Envoyer la demande</string>
+    <string name="error_request_fields">Veuillez remplir tous les champs de la demande.</string>
+    <string name="request_created_success">Demande d\'accès enregistrée.</string>
+    <string name="req_statut_en_attente">En attente</string>
+    <string name="req_statut_approuvee">Approuvée</string>
+    <string name="req_statut_refusee">Refusée</string>
+
+    <!-- Étape 4 : Simulateur & Évacuation -->
+    <string name="simulator_title">Simulateur de lecteur</string>
+    <string name="sim_label_badge">Badge à présenter</string>
+    <string name="sim_label_access_point">Point d\'accès (lecteur)</string>
+    <string name="sim_label_direction">Sens du passage</string>
+    <string name="sim_hint_timestamp">Horodatage UTC optionnel (vide = maintenant)</string>
+    <string name="sim_btn_now">Maintenant</string>
+    <string name="sim_btn_off_hours">Hors horaire (23:30)</string>
+    <string name="sim_btn_simulate">Simuler le passage</string>
+    <string name="sim_decision_authorized">PASSAGE AUTORISÉ</string>
+    <string name="sim_decision_refused">PASSAGE REFUSÉ</string>
+    <string name="sim_alerts_triggered">Alertes déclenchées (%1$d)</string>
+    <string name="sim_btn_view_alerts">Ouvrir les alertes</string>
+
+    <string name="evacuation_title">Liste d\'évacuation</string>
+    <string name="evac_label_building">Bâtiment à inspecter</string>
+    <string name="evac_hint_day">Jour (AAAA-MM-JJ)</string>
+    <string name="evac_btn_refresh">Actualiser</string>
+    <string name="evac_empty">Aucune personne actuellement présente dans ce bâtiment à cette date.</string>
+    <string name="evac_summary">%1$d personne(s) présente(s) • Capacité : %2$d</string>
+
+    <!-- Étape 5 : Administration & Audit -->
+    <string name="admin_users_title">Gestion des utilisateurs</string>
+    <string name="admin_badges_title">Gestion des badges</string>
+    <string name="admin_buildings_rules_title">Bâtiments et règles</string>
+    <string name="admin_thresholds_title">Seuils de détection IA</string>
+    <string name="audit_title">Journal d\'audit</string>
+    <string name="admin_list_empty">Aucun élément à afficher.</string>
+    <string name="tab_buildings">Bâtiments</string>
+    <string name="tab_rules">Règles d\'accès</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="thresholds_saved">Seuils IA mis à jour avec succès.</string>
+    <string name="hint_walk_speed">Vitesse de marche (m/s)</string>
+    <string name="hint_max_refus">Nombre max de refus avant alerte</string>
+    <string name="hint_window_min">Fenêtre temporelle (minutes)</string>
+    <string name="hint_z_score">Seuil Z-score (pic de fréquentation)</string>
+    <string name="error_invalid_numbers">Veuillez saisir des valeurs numériques valides.</string>
+    <string name="mod_review_requests_title">Valider les demandes d\'accès</string>
+    <string name="mod_review_requests_desc">Approuver ou refuser les demandes exceptionnelles</string>
+
+    <!-- Étape 6 : Tableau de bord, rapports & alertes critiques -->
+    <string name="dashboard_title">Tableau de bord</string>
+    <string name="reports_title">Rapports mensuels</string>
+    <string name="critical_banner_msg">%1$d alerte(s) critique(s) non traitée(s) — Appuyez pour voir</string>
+    <string name="dash_section_top_buildings">Top 5 bâtiments les plus fréquentés</string>
+    <string name="dash_section_critical">Alertes critiques récentes</string>
+    <string name="dash_no_critical">Aucune alerte critique récente.</string>
+    <string name="report_section_motifs">Refus par motif</string>
+    <string name="report_section_alert_types">Alertes par type</string>
+    <string name="report_section_buildings">Fréquentation par bâtiment</string>
+    <string name="report_empty_data">Aucune donnée disponible pour ce mois.</string>
+</resources>
